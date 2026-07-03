@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+@theme {
+  --color-latam-red: #E8114B;
+  --color-latam-blue: #1b1464;
+  --color-zen-sidebar: #0f172a;
+  --color-zen-sidebar-hover: #1e293b;
+  --color-zen-bg: #f8fafc;
+  --color-zen-accent: #3b82f6;
+  --color-zen-success: #10b981;
+  --color-zen-warning: #f59e0b;
+  --color-zen-error: #ef4444;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background-color: var(--color-zen-bg);
+}

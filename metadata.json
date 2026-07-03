@@ -1,0 +1,6 @@
+{
+  "name": "AIRA",
+  "description": "Roleplay simulation platform for LATAM Airlines Call Center executives.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
